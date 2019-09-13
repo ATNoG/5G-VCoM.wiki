@@ -12,6 +12,8 @@ Please use the sidebar on the right to navigate through this WIKI.
 
 **_Contributors_**
 
+- Manuel Fernandes
+- Tiago Vieira
 - Rui Silva
 - David Santos
 - Carlos Guimaraes
