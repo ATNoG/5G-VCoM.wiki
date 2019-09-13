@@ -9,4 +9,4 @@
 * [Setting up the Controller](#)
 
 ## Support
-* [Contact](#)
+* [Contact](home#authors)
