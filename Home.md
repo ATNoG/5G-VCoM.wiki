@@ -8,7 +8,7 @@ Please use the sidebar on the right to navigate through this WIKI.
 
 - [Flavio Meneses](https://www.it.pt/Members/Index/18857) (Developer)
 - [Daniel Corujo](https://www.it.pt/Members/Index/1953) (Project Manager)
-- [Rui Aguair](https://www.it.pt/Members/Index/357) (Team Leader)
+- [Rui Aguiar](https://www.it.pt/Members/Index/357) (Team Leader)
 
 **_Contributors_**
 
